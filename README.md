@@ -2,7 +2,7 @@
 
 A number guessing game with two modes: play solo against the computer, or create a room and take turns guessing against a friend in real time.
 
-**Live demo:** `https://your-game-url.com`
+**▶ Live preview:** https://edward05010.github.io/number-guessing/
 
 ---
 
@@ -57,7 +57,7 @@ guess-game/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/Edward05010/guess-game.git
+git clone https://github.com/Edward05010/number-guessing.git
 cd guess-game
 ```
 
