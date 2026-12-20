@@ -1,5 +1,7 @@
 # Number Guessing Game
 
+**▶ Live preview:** https://edward05010.github.io/number-guessing/
+
 A browser number-guessing game with Firebase integration.
 
 ## Tech
